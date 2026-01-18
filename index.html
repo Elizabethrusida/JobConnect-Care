@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JobConnect Care - Career Starts with Care</title>
+    <style>
+        /* Global Styles */
+        body {
+            font-family: 'Arial', sans-serif;
+            margin: 0;
+            padding: 0;
+            background: linear-gradient(to bottom, #e8f4f8, #f0f8e8);
+            color: #333;
+            line-height: 1.6;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        h1, h2, h3 {
+            color: #2c5f2d;
+        }
+        p {
+            margin-bottom: 20px;
+        }
+        button, .cta-btn {
+            background: #4a90e2;
+            color: white;
+            border: none;
+            padding: 12px 24px;
+            border-radius: 25px;
+            cursor: pointer;
+            font-size: 16px;
+            transition: background 0.3s;
+        }
+        button:hover, .cta-btn:hover {
+            background: #357abd;
+        }
+        .section {
+            padding: 60px 0;
+            display: none;
+        }
+        .section.active {
+            display: block;
+        }
+        /* Header */
+        header {
+            background: #f9f9f9;
+            padding: 10px 0;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        nav ul {
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            margin: 0;
+            padding: 0;
+        }
+        nav li {
+            margin: 0 20px;
+        }
+        nav a {
+            text-decoration: none;
+            color: #2c5f2d;
+            font-weight: bold;
+        }
+        /* Hero */
+        .hero {
+            text-align: center;
+            background: url('https://via.placeholder.com/1200x400/4a90e2/ffffff?text=Empathetic+Care') no-repeat center/cover;
+            color: white;
+            padding: 100px 20px;
+            border-radius: 15px;
+            margin-bottom: 40px;
+        }
+        .hero h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+        }
+        .hero p {
+            font-size: 1.2em;
+        }
+        /* Cards */
+        .card-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+        }
+        .card {
+            background: white;
+            padding: 20px;
+            border-radius: 15px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            text-align: center;
+        }
+        .card img {
+            width: 100%;
+            height: 150px;
+            object-fit: cover;
+            border-radius: 10px;
+        }
+        /* Forms */
+        form {
+            max-width: 600px;
+            margin: 0 auto;
+            background: white;
+            padding: 20px;
+            border-radius: 15px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+        label {
+            display: block;
+            margin-bottom: 10px;
+        }
+        input, select, textarea {
+            width: 100%;
+            padding: 10px;
+            margin-bottom: 20px;
+            border: 1px solid #ddd;
+            border-radius: 10px;
+        }
+        /* Footer */
+        footer {
+            background: #2c5f2d;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+        /* Mobile Responsiveness */
+        @media (max-width: 768px) {
+            nav ul {
+                flex-direction: column;
+            }
+            .hero h1 {
+                font-size: 2em;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <ul>
+                <li><a href="#" onclick="showSection('home')">Home</a></li>
+                <li><a href="#" onclick="showSection('register')">Register</a></li>
+                <li><a href="#" onclick="showSection('hub')">Career Care Hub</a></li>
+                <li><a href="#" onclick="showSection('programs')">Programs</a></li>
+                <li><a href="#" onclick="showSection('opportunities')">Opportunities</a></li>
+                <li><a href="#" onclick="showSection('insights')">Insights</a></li>
+                <li><a href="#" onclick="showSection('about')">About</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Landing Page (Home) -->
+    <section id="home" class="section active">
+        <div class="hero">
+            <h1>Bukan Sekadar Cari Kerja. Kami Bantu Kamu Menemukan Arah.</h1>
+            <p>JobConnect Care membantu generasi muda memulihkan arah karier, kesehatan mental, dan kesiapan kerja sebelum memasuki dunia kerja.</p>
+            <button class="cta-btn" onclick="showSection('register')">Mulai Konseling Karier</button>
+            <button class="cta-btn" onclick="showSection('register')">Saya Fresh Graduate</button>
+            <button class="cta-btn" onclick="showSection('register')">Saya Ingin Kembali Bekerja</button>
+        </div>
+        <div class="container">
+            <h2>Data & Value Proposition</h2>
+            <p>Hampir 10 juta pemuda Indonesia berada dalam status NEET (BPS). Burnout dan pekerjaan non-standar menjadi risiko utama pekerja muda (WHO & ILO).</p>
+            <ul>
+                <li>Career-first approach: Counseling before placement.</li>
+                <li>Sustainable & humane employment.</li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- User Registration & Profile Setup -->
+    <section id="register" class="section">
+        <div class="container">
+            <h2>Buat Profil Karier Anda</h2>
+            <p>Kami hadir untuk mendukung perjalanan karier Anda dengan empati dan kerahasiaan.</p>
+            <form id="profileForm">
+                <label>Status Anda:</label>
+                <select id="status">
+                    <option>Fresh Graduate</option>
+                    <option>Working Professional</option>
+                    <option>Burnout / Toxic Workplace</option>
+                    <option>Laid-off / Re-entry</option>
+                </select>
+                <label>Minat Karier:</label>
+                <input type="text" placeholder="e.g., Teknologi, Kesehatan">
+                <label>Tantangan Saat Ini (Opsional & Rahasia):</label>
+                <textarea placeholder="Bagikan jika Anda merasa nyaman"></textarea>
+                <button type="submit">Simpan Profil</button>
+            </form>
+            <p><small>Data Anda aman dan digunakan hanya untuk personalisasi layanan. Lihat <a href="#privacy">Kebijakan Privasi</a>.</small></p>
+        </div>
+    </section>
+
+    <!-- Career Care Hub -->
+    <section id="hub" class="section">
+        <div class="container">
+            <h2>Career Care Hub</h2>
+            <div class="card-grid">
+                <div class="card">
+                    <h3>Career Counseling & Burnout Recovery</h3>
+                    <p>Sesi 1-on-1 untuk arah karier, pemulihan burnout, dan perencanaan transisi.</p>
+                    <button onclick="alert('Jadwalkan sesi counseling')">Jadwalkan Sesi</button>
+                </div>
+                <div class="card">
+                    <h3>Career Mapping & Readiness Assessment</h3>
+                    <p>Mapping keterampilan, cek kesiapan mental, dan saran jalur karier.</p>
+                    <button onclick="startAssessment()">Mulai Assessment</button>
+                </div>
+            </div>
+            <div id="assessmentResult" style="display:none;">
+                <h3>Hasil Assessment</h3>
+                <p id="resultText">Berdasarkan profil Anda, kami sarankan fase pemulihan sebelum melamar pekerjaan.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Programs Page -->
+    <section id="programs" class="section">
+        <div class="container">
+            <h2>Program Kami</h2>
+            <div class="card-grid">
+                <div class="card">
+                    <img src="https://via.placeholder.com/300x150/4a90e2/ffffff?text=Fresh+Graduate" alt="Fresh Graduate Program">
+                    <h3>Fresh Graduate Career Guidance</h3>
+                    <p>Mapping arah, kesiapan entry-level, dan persiapan wawancara.</p>
+                </div>
+                <div class="card">
+                    <img src="https://via.placeholder.com/300x150/4a90e2/ffffff?text=Re-entry" alt="Re-entry Program">
+                    <h3>Career Re-entry Program</h3>
+                    <p>Membangun kepercayaan, update keterampilan, dan penempatan bertahap.</p>
+                </div>
+                <div class="card">
+                    <img src="https://via.placeholder.com/300x150/4a90e2/ffffff?text=Mentoring" alt="Mentoring Program">
+                    <h3>Skill Development & Mentoring</h3>
+                    <p>Pelatihan singkat, keterampilan relevan industri, dan mentoring karier.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Opportunity Hub -->
+    <section id="opportunities" class="section">
+        <div class="container">
+            <h2>Opportunity Hub</h2>
+            <p>Lowongan pekerjaan hanya ditampilkan setelah tahap kesiapan karier. Kami prioritaskan budaya kerja yang sehat.</p>
+            <div class="card-grid">
+                <div class="card">
+                    <h3>Perusahaan Partner: TechCare Inc.</h3>
+                    <p>Budaya kerja: Kolaboratif. Jam kerja: Fleksibel. Jenis: Remote. Dukungan kesehatan mental: Ya.</p>
+                    <button onclick="alert('Lamar setelah assessment')">Lihat Lowongan</button>
+                </div>
+                <!-- Add more partner cards as needed -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Career Insight & Resources -->
+    <section id="insights" class="section">
+        <div class="container">
+            <h2>Career Insights & Resources</h2>
+            <div class="card-grid">
+                <div class="card">
+                    <h3>Artikel: Mengatasi Burnout di Karier Awal</h3>
+                    <p>Berdasarkan data WHO, pelajari tips pemulihan.</p>
+                </div>
+                <div class="card">
+                    <h3>Video: Refleksi Karier</h3>
+                    <p>Tonton video singkat untuk introspeksi.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About & Impact -->
+    <section id="about" class="section">
+        <div class="container">
+            <h2>Tentang Kami & Dampak</h2>
+            <p>Misi: Membantu generasi muda menemukan karier yang bermakna dengan prioritas kesejahteraan.</p>
+            <p>Visi: Dunia kerja yang lebih manusiawi.</p>
+            <h3>Alignment SDG:</h3>
+            <ul>
+                <li>SDG 8: Decent Work & Economic Growth</li>
+                <li>SDG 3: Good Health & Well-being</li>
+                <li>SDG 4: Quality Education</li>
+                <li>SDG 10: Reduced Inequalities</li>
+            </ul>
+            <p>Tujuan dampak sosial: Mengurangi NEET dan burnout melalui dukungan holistik.</p>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 JobConnect Care. Career Starts with Care. <a href="#privacy">Privasi</a></p>
+    </footer>
+
+    <script>
+        // Navigation
+        function showSection(sectionId) {
+            document.querySelectorAll('.section').forEach(sec => sec.classList.remove('active'));
+            document.getElementById(sectionId).classList.add('active');
+        }
+
+        // Profile Form Submission
+        document.getElementById('profileForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('Profil disimpan! Kami akan sesuaikan layanan berdasarkan ini.');
+        });
+
+        // Simple Assessment Quiz
+        function startAssessment() {
+            const status = document.getElementById('status').value;
+            let result = 'Ready to apply';
+            if (status === 'Burnout / Toxic Workplace') result = 'Recovery phase recommended';
+            document.getElementById('resultText').textContent = `Berdasarkan status Anda (${status}), kami sarankan: ${result}.`;
+            document.getElementById('assessmentResult').style.display = 'block';
+        }
+    </script>
+</body>
+</html>
